@@ -17057,13 +17057,13 @@ object TStyleContainer
   end
   object TRectangle
     StyleName = 'panelstyle'
-    Fill.Color = x05000000
+    Align = Center
+    Fill.Color = xFF19314A
     HitTest = False
     Size.Width = 50.000000000000000000
     Size.Height = 50.000000000000000000
     Size.PlatformDefault = False
     Stroke.Color = xFF5C6D7F
-    Visible = False
     XRadius = 2.000000000000000000
     YRadius = 2.000000000000000000
   end
