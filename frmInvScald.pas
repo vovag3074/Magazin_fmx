@@ -94,6 +94,7 @@ type
     procedure tlModFocusedNodeChanged(Sender: TObject; ANode: TTMSFNCTreeViewVirtualNode);
     procedure tlModGetNodeTextColor(Sender: TObject; ANode: TTMSFNCTreeViewVirtualNode; AColumn: Integer; var ATextColor: TTMSFNCGraphicsColor);
     procedure miRepSizeClick(Sender: TObject);
+    procedure Panel1DblClick(Sender: TObject);
   private
     { Private declarations }
     function ListDet(ANode: TTMSFNCTreeViewNode): Float64;
@@ -458,6 +459,11 @@ begin
   begin
     ShowReportJson('ShModZak.fr3', '[{"NM":"' + Node.DataInteger.ToString + '"}]');
   end;
+end;
+
+procedure TfmInv.Panel1DblClick(Sender: TObject);
+begin
+  myHelp.ShowHelpDefaultPage;
 end;
 
 procedure TfmInv.pmModPopup(Sender: TObject);

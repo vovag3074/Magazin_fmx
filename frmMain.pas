@@ -28,7 +28,7 @@ uses
   FMX.DialogService, FireDAC.Phys.IBBase, FMX.TMSFNCCustomScrollControl,
   FMX.TMSFNCTileList, FMX.Platform, FMX.ApplicationEvents, FMX.ListBox, FMX.Edit,
   CryptBase, AESObj, MiscObj, CryptoConst, FMX.Ani, System.Actions, FMX.ActnList,
-  FireDAC.FMXUI.Async, FireDAC.Comp.UI, FMX.Styles;
+  FireDAC.FMXUI.Async, FireDAC.Comp.UI, FMX.Styles, ZipHelp, FMX.ZiphelpViewer;
 
 type
   TfmMain = class(TForm)
@@ -133,6 +133,8 @@ type
     procedure GetValutFromComboBox(NoValut: Integer; var myBox: TComboBox);
     procedure onEditChangeTracking(Sender: TObject);
     procedure DinLoadStyle(StyleIndex: Integer);
+    //--------------------------
+    procedure ZiphelpShowHelp(Sender: TObject; AUrl: String);
   end;
 procedure ShowInfo(T: string);
 
@@ -154,6 +156,9 @@ var
   fmMain: TfmMain;
   myINI: TIniFile;
   myStyleIndex:Integer;
+  myHelp:TZiphelp;
+  ZiphelpViewer:TZiphelpViewer;
+
   {$IFDEF MSWINDOWS}
   NtC: TNotificationCenter;
   Nt: TNotification;
@@ -317,7 +322,7 @@ end;
 
 procedure TfmMain.FormCreate(Sender: TObject);
 begin
-  myINI := TIniFile.Create(getStartProgrammDir + PathDelim + 'Bazar.ini');
+  myINI := TIniFile.Create(getStartProgrammDir + 'Bazar.ini');
   DoDBConnect;
   DistValut := TDictionary<integer, string>.Create;
   DistValut.Clear;
@@ -325,6 +330,11 @@ begin
   isLowConnect := False;
   myStyleIndex := myINI.ReadInteger('Theme','ThemeIndex',0);
   DinLoadStyle(myStyleIndex);
+  myHelp := TZiphelp.Create(Application);
+  myHelp.OpenZipFile(getStartProgrammDir + 'ShoesMaster.zhelp');
+  ZiphelpViewer := TZiphelpViewer.Create(nil);
+  ZiphelpViewer.Caption:='Рабочее место продавца';
+  myHelp.OnShowHelp := ZiphelpShowHelp;
 end;
 
 function TfmMain.GetTranID: string;
@@ -694,6 +704,12 @@ begin
   qUpdSclad.Prepare;
   qUpdSclad.Execute;
   IBT.Commit;
+end;
+
+procedure TfmMain.ZiphelpShowHelp(Sender: TObject; AUrl: String);
+begin
+  ZiphelpViewer.Webbrowser.Navigate(AUrl);
+  ZiphelpViewer.Show;  //display help window
 end;
 
 procedure ShowInfo(T: string);

@@ -1,0 +1,141 @@
+object ZiphelpViewer: TZiphelpViewer
+  Left = 0
+  Top = 0
+  Caption = 'Ziphelp Viewer (FMX Prototype)'
+  ClientHeight = 621
+  ClientWidth = 757
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  DesignerMasterStyle = 0
+  object pnlToolbar: TPanel
+    Align = Top
+    Padding.Left = 2.000000000000000000
+    Padding.Top = 2.000000000000000000
+    Padding.Bottom = 2.000000000000000000
+    Size.Width = 757.000000000000000000
+    Size.Height = 34.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object btnHome: TSpeedButton
+      Action = actHome
+      Align = Left
+      Enabled = True
+      StyledSettings = [Family, Style, FontColor]
+      ImageIndex = -1
+      Position.X = 2.000000000000000000
+      Position.Y = 2.000000000000000000
+      Size.Width = 71.000000000000000000
+      Size.Height = 30.000000000000000000
+      Size.PlatformDefault = False
+      Text = #8962' Home'
+      TextSettings.Font.Size = 15.000000000000000000
+    end
+    object btnHistoryBack: TSpeedButton
+      Tag = -1
+      Action = actHistoryBack
+      Align = Left
+      Enabled = False
+      StyledSettings = [Family, Style, FontColor]
+      ImageIndex = -1
+      Position.X = 73.000000000000000000
+      Position.Y = 2.000000000000000000
+      Size.Width = 30.000000000000000000
+      Size.Height = 30.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 15.000000000000000000
+    end
+    object btnHistoryForward: TSpeedButton
+      Tag = 1
+      Action = actHistoryForward
+      Align = Left
+      Enabled = False
+      StyledSettings = [Family, Style, FontColor]
+      ImageIndex = -1
+      Position.X = 103.000000000000000000
+      Position.Y = 2.000000000000000000
+      Size.Width = 30.000000000000000000
+      Size.Height = 30.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 15.000000000000000000
+    end
+    object btnDebug1: TSpeedButton
+      Align = Right
+      StyledSettings = [Family, Style, FontColor]
+      Position.X = 517.000000000000000000
+      Position.Y = 2.000000000000000000
+      Size.Width = 139.000000000000000000
+      Size.Height = 30.000000000000000000
+      Size.PlatformDefault = False
+      Text = #55357#56589' UserAgent'
+      TextSettings.Font.Size = 15.000000000000000000
+      OnClick = btnDebug1Click
+    end
+    object btnDebug2: TSpeedButton
+      Align = Right
+      StyledSettings = [Family, Style, FontColor]
+      Hint = 'Clear debugging log'
+      Position.X = 656.000000000000000000
+      Position.Y = 2.000000000000000000
+      Size.Width = 101.000000000000000000
+      Size.Height = 30.000000000000000000
+      Size.PlatformDefault = False
+      Text = #9114' Clear Log'
+      TextSettings.Font.Size = 15.000000000000000000
+      OnClick = btnDebug2Click
+    end
+  end
+  object HistoryUpdateTimer: TTimer
+    Enabled = False
+    Interval = 500
+    OnTimer = HistoryUpdateTimerTimer
+    Left = 312
+    Top = 65
+  end
+  object meDebug: TMemo
+    Touch.InteractiveGestures = [Pan, LongTap, DoubleTap]
+    DataDetectorTypes = []
+    Lines.Strings = (
+      'meDebug')
+    Align = Bottom
+    Position.Y = 476.000000000000000000
+    Size.Width = 757.000000000000000000
+    Size.Height = 145.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+    Viewport.Width = 753.000000000000000000
+    Viewport.Height = 141.000000000000000000
+  end
+  object WebBrowser: TWebBrowser
+    Align = Client
+    Size.Width = 757.000000000000000000
+    Size.Height = 442.000000000000000000
+    Size.PlatformDefault = False
+    WindowsEngine = IEOnly
+    URL = 'https://www.helpandmanual.com/ziphelp/'
+    OnShouldStartLoadWithRequest = WebBrowserShouldStartLoadWithRequest
+  end
+  object ZiphelpViewerActions: TActionList
+    Left = 184
+    Top = 64
+    object actHome: TAction
+      Text = #55356#57312' Home'
+      Hint = 'Home'
+      OnExecute = actNavigateExecute
+    end
+    object actHistoryBack: TAction
+      Tag = -1
+      Text = #5130
+      Enabled = False
+      Hint = 'Click to go back'
+      OnExecute = actNavigateExecute
+    end
+    object actHistoryForward: TAction
+      Tag = 1
+      Text = #5125
+      Enabled = False
+      Hint = 'Click to go forward'
+      OnExecute = actNavigateExecute
+    end
+  end
+end
