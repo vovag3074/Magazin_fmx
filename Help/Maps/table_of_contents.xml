@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<map xmlns:xsi="http://www.w3.org/2001/XInclude" defaulttopic="id_About">
+  <topicref type="topic" id="463655564404293" build="ALL" modified="2026-12-09T11:47:30.210Z" icon="3" href="id_About">
+    <caption translate="true">Внешний вид</caption>
+  </topicref>
+  <topicref type="topic" id="46365978153017" build="ALL" modified="2026-12-09T12:49:25.632Z" icon="2" href="id_move_bazar">
+    <caption translate="true">Прием на магазин</caption>
+  </topicref>
+</map>

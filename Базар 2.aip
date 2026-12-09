@@ -2,6 +2,8 @@
 <DOCUMENT Type="Advanced Installer" CreateVersion="23.8" version="24.2.1" PreviousModules="enterprise" Modules="architect" RootPath="." Language="ru" Id="{67C943D4-1A41-4307-876A-9B770D3E13FF}">
   <COMPONENT cid="caphyon.advinst.msicomp.ProjectOptionsComponent">
     <ROW Name="HiddenItems" Value="ActSyncAppComponent;CPLAppletComponent;AutorunComponent;GameUxComponent;SilverlightSlnComponent;SharePointSlnComponent;ActSyncAppComponent;CPLAppletComponent;AutorunComponent;GameUxComponent;SilverlightSlnComponent;SharePointSlnComponent"/>
+    <ROW Name="TilesAssetGenDestFolderPath" Value="Generated Tiles" ValueType="1"/>
+    <ROW Name="TilesAssetGenScales" Value="Scale 80, Scale 200, Scale 100, Scale 125, Scale 140, Scale 150, Scale 180, Scale 400"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiPropsComponent">
     <ROW Property="AI_BITMAP_DISPLAY_MODE" Value="0"/>
@@ -34,10 +36,10 @@
     <ROW Property="AppLogoIcon" Value="applogo.png" MultiBuildValue="DefaultBuild:MainIcon.png" Type="1" MsiKey="AppLogoIcon"/>
     <ROW Property="AppLogoIconDark" Value="applogodark.png" MultiBuildValue="DefaultBuild:MainIcon.png" Type="1" MsiKey="AppLogoIconDark"/>
     <ROW Property="Manufacturer" Value="Tsevo"/>
-    <ROW Property="ProductCode" Value="1049:{E3EB4AA1-9252-41BB-9EA7-362503AFDFDD} " Type="16"/>
+    <ROW Property="ProductCode" Value="1049:{59F03B26-CF7C-4A19-8796-083ACC727FEA} " Type="16"/>
     <ROW Property="ProductLanguage" Value="1033"/>
     <ROW Property="ProductName" Value="Базар 2"/>
-    <ROW Property="ProductVersion" Value="2.0.2" Options="32"/>
+    <ROW Property="ProductVersion" Value="2.0.3" Options="32"/>
     <ROW Property="SecureCustomProperties" Value="OLDPRODUCTS;AI_NEWERPRODUCTFOUND;AI_SETUPEXEPATH;SETUPEXEDIR;AI_SYNC_EXTERNALUI_CACHE_CLEANUP"/>
     <ROW Property="UpgradeCode" Value="{3C05F211-3308-4FB7-BD65-F68DB745B0FC}"/>
     <ROW Property="WindowsType9X" MultiBuildValue="DefaultBuild:Windows 9x/ME" ValueLocId="-"/>
@@ -65,12 +67,13 @@
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiCompsComponent">
     <ROW Component="A918597FE054CCCB65ABDBA0AD8F63C" ComponentId="{7C927F88-2F14-4472-86B1-EEEF243261BF}" Directory_="APPDIR" Attributes="260" KeyPath="A918597FE054CCCB65ABDBA0AD8F63C" Options="2"/>
-    <ROW Component="AI_CustomARPName" ComponentId="{8E2E61EE-D13E-4B52-87BD-417A77285561}" Directory_="APPDIR" Attributes="260" KeyPath="DisplayName" Options="1"/>
+    <ROW Component="AI_CustomARPName" ComponentId="{DD6AD7E5-6918-4BC1-A498-534F99787A35}" Directory_="APPDIR" Attributes="260" KeyPath="DisplayName" Options="1"/>
     <ROW Component="AI_ExePath" ComponentId="{377E3072-225C-4C4E-BC15-C6B5B93B5D61}" Directory_="APPDIR" Attributes="260" KeyPath="AI_ExePath"/>
     <ROW Component="APPDIR" ComponentId="{F6CAA97A-9097-4051-934C-AF2257BA844B}" Directory_="APPDIR" Attributes="0"/>
+    <ROW Component="Bazar.VisualElementsManifest.xml" ComponentId="{5E92AB6D-D0CE-45AE-8812-371A98A9EE5A}" Directory_="APPDIR" Attributes="0" KeyPath="Bazar.VisualElementsManifest.xml"/>
     <ROW Component="Bazar.exe" ComponentId="{A491BE65-8E71-47F8-A675-E94CC8123995}" Directory_="APPDIR" Attributes="256" KeyPath="Bazar.exe"/>
     <ROW Component="C4FE6FD5B7C4D07B3A313E754A9A6A8" ComponentId="{3EF3E3FC-FC48-4A70-8770-B510DE80CC47}" Directory_="APPDIR" Attributes="260" KeyPath="C4FE6FD5B7C4D07B3A313E754A9A6A8" Options="2"/>
-    <ROW Component="Coral.Lin.style" ComponentId="{7810C1E9-0CCF-463F-A8F2-002FC6631EE3}" Directory_="Style_Dir" Attributes="0" KeyPath="Coral.Lin.style" Type="0"/>
+    <ROW Component="Coral.Lin.style" ComponentId="{7810C1E9-0CCF-463F-A8F2-002FC6631EE3}" Directory_="Style_Dir" Attributes="0" KeyPath="material.style" Type="0"/>
     <ROW Component="NetDocs.cer" ComponentId="{FE73ECEF-7560-434F-9E6C-F3277559337E}" Directory_="APPDIR" Attributes="0" KeyPath="NetDocs.cer" Type="0"/>
     <ROW Component="ProductInformation" ComponentId="{BD222AA3-6B6E-4967-9951-CB09A7E486EE}" Directory_="APPDIR" Attributes="260" KeyPath="Version"/>
     <ROW Component="Rep" ComponentId="{092D33DC-9B76-4546-B04F-E644A179DFE8}" Directory_="Rep_Dir" Attributes="0"/>
@@ -82,6 +85,7 @@
     <ROW Feature="A918597FE054CCCB65ABDBA0AD8F63C" Title="Visual C++ Redistributable for Visual Studio 2015-2022 x86" Description="Visual C++ Redistributable for Visual Studio 2015-2022 x86" Display="5" Level="1" Attributes="0"/>
     <ROW Feature="C4FE6FD5B7C4D07B3A313E754A9A6A8" Title="Visual C++ Redistributable for Visual Studio 2015-2022 x64" Description="Visual C++ Redistributable for Visual Studio 2015-2022 x64" Display="3" Level="1" Attributes="0"/>
     <ROW Feature="MainFeature" Title="MainFeature" Description="Description" Display="1" Level="1" Directory_="APPDIR" Attributes="0"/>
+    <ROW Feature="TileAssets_DefaultBuild" Title="TileAssets_DefaultBuild" Description="Описание" Display="0" Level="1" Directory_="APPDIR" Attributes="0" Options="271" Builds="DefaultBuild"/>
     <ATTRIBUTE name="CurrentFeature" value="MainFeature"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiFilesComponent">
@@ -106,44 +110,52 @@
     <ROW File="SRepTmpMove1.fr3" Component_="repAnent0.fr3" FileName="SREPTM~1.FR3|SRepTmpMove1.fr3" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Rep\SRepTmpMove1.fr3" SelfReg="false"/>
     <ROW File="SRepTmpMove2.fr3" Component_="repAnent0.fr3" FileName="SREPTM~2.FR3|SRepTmpMove2.fr3" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Rep\SRepTmpMove2.fr3" SelfReg="false"/>
     <ROW File="NetDocs.cer" Component_="NetDocs.cer" FileName="NetDocs.cer" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\NetDocs.cer" SelfReg="false" DigSign="true"/>
-    <ROW File="Coral.Lin.style" Component_="Coral.Lin.style" FileName="CORALL~1.STY|Coral.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Coral.Lin.style" SelfReg="false"/>
-    <ROW File="Coral.Mac.style" Component_="Coral.Lin.style" FileName="CORALM~1.STY|Coral.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Coral.Mac.style" SelfReg="false"/>
-    <ROW File="Coral.Win.style" Component_="Coral.Lin.style" FileName="CORALW~1.STY|Coral.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Coral.Win.style" SelfReg="false"/>
-    <ROW File="DarkBlue.Lin.style" Component_="Coral.Lin.style" FileName="DARKBL~1.STY|DarkBlue.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\DarkBlue.Lin.style" SelfReg="false"/>
-    <ROW File="DarkBlue.Mac.style" Component_="Coral.Lin.style" FileName="DARKBL~2.STY|DarkBlue.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\DarkBlue.Mac.style" SelfReg="false"/>
-    <ROW File="DarkBlue.Win.style" Component_="Coral.Lin.style" FileName="DARKBL~3.STY|DarkBlue.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\DarkBlue.Win.style" SelfReg="false"/>
-    <ROW File="DarkPearl.Lin.style" Component_="Coral.Lin.style" FileName="DARKPE~1.STY|DarkPearl.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\DarkPearl.Lin.style" SelfReg="false"/>
-    <ROW File="DarkPearl.Mac.style" Component_="Coral.Lin.style" FileName="DARKPE~2.STY|DarkPearl.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\DarkPearl.Mac.style" SelfReg="false"/>
-    <ROW File="DarkPearl.Win.style" Component_="Coral.Lin.style" FileName="DARKPE~3.STY|DarkPearl.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\DarkPearl.Win.style" SelfReg="false"/>
-    <ROW File="DarkWin11.Lin.style" Component_="Coral.Lin.style" FileName="DARKWI~1.STY|DarkWin11.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\DarkWin11.Lin.style" SelfReg="false"/>
-    <ROW File="DarkWin11.Mac.style" Component_="Coral.Lin.style" FileName="DARKWI~2.STY|DarkWin11.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\DarkWin11.Mac.style" SelfReg="false"/>
-    <ROW File="DarkWin11.win.style" Component_="Coral.Lin.style" FileName="DARKWI~3.STY|DarkWin11.win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\DarkWin11.win.style" SelfReg="false"/>
-    <ROW File="Gnome.Lin.style" Component_="Coral.Lin.style" FileName="GNOMEL~1.STY|Gnome.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Gnome.Lin.style" SelfReg="false"/>
-    <ROW File="Gnome.Mac.style" Component_="Coral.Lin.style" FileName="GNOMEM~1.STY|Gnome.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Gnome.Mac.style" SelfReg="false"/>
-    <ROW File="Gnome.Win.style" Component_="Coral.Lin.style" FileName="GNOMEW~1.STY|Gnome.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Gnome.Win.style" SelfReg="false"/>
-    <ROW File="Green.Lin.style" Component_="Coral.Lin.style" FileName="GREENL~1.STY|Green.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Green.Lin.style" SelfReg="false"/>
-    <ROW File="Green.Mac.style" Component_="Coral.Lin.style" FileName="GREENM~1.STY|Green.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Green.Mac.style" SelfReg="false"/>
-    <ROW File="Green.Win.style" Component_="Coral.Lin.style" FileName="GREENW~1.STY|Green.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Green.Win.style" SelfReg="false"/>
-    <ROW File="GreenDark.Lin.style" Component_="Coral.Lin.style" FileName="GREEND~1.STY|GreenDark.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\GreenDark.Lin.style" SelfReg="false"/>
-    <ROW File="GreenDark.Mac.style" Component_="Coral.Lin.style" FileName="GREEND~2.STY|GreenDark.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\GreenDark.Mac.style" SelfReg="false"/>
-    <ROW File="GreenDark.Win.style" Component_="Coral.Lin.style" FileName="GREEND~3.STY|GreenDark.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\GreenDark.Win.style" SelfReg="false"/>
-    <ROW File="Gulf.Lin.style" Component_="Coral.Lin.style" FileName="GULFLI~1.STY|Gulf.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Gulf.Lin.style" SelfReg="false"/>
-    <ROW File="Gulf.Mac.style" Component_="Coral.Lin.style" FileName="GULFMA~1.STY|Gulf.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Gulf.Mac.style" SelfReg="false"/>
-    <ROW File="Gulf.Win.style" Component_="Coral.Lin.style" FileName="GULFWI~1.STY|Gulf.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Gulf.Win.style" SelfReg="false"/>
-    <ROW File="Neon.Lin.style" Component_="Coral.Lin.style" FileName="NEONLI~1.STY|Neon.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Neon.Lin.style" SelfReg="false"/>
-    <ROW File="Neon.Mac.style" Component_="Coral.Lin.style" FileName="NEONMA~1.STY|Neon.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Neon.Mac.style" SelfReg="false"/>
-    <ROW File="Neon.Win.style" Component_="Coral.Lin.style" FileName="NEONWI~1.STY|Neon.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Neon.Win.style" SelfReg="false"/>
-    <ROW File="Nero.Lin.style" Component_="Coral.Lin.style" FileName="NEROLI~1.STY|Nero.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Nero.Lin.style" SelfReg="false"/>
-    <ROW File="Nero.Mac.style" Component_="Coral.Lin.style" FileName="NEROMA~1.STY|Nero.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Nero.Mac.style" SelfReg="false"/>
-    <ROW File="Nero.Win.style" Component_="Coral.Lin.style" FileName="NEROWI~1.STY|Nero.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Nero.Win.style" SelfReg="false"/>
-    <ROW File="Ubuntu.Lin.style" Component_="Coral.Lin.style" FileName="UBUNTU~1.STY|Ubuntu.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Ubuntu.Lin.style" SelfReg="false"/>
-    <ROW File="Ubuntu.Mac.style" Component_="Coral.Lin.style" FileName="UBUNTU~2.STY|Ubuntu.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Ubuntu.Mac.style" SelfReg="false"/>
-    <ROW File="Ubuntu.Win.style" Component_="Coral.Lin.style" FileName="UBUNTU~3.STY|Ubuntu.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\Ubuntu.Win.style" SelfReg="false"/>
-    <ROW File="White11.Lin.style" Component_="Coral.Lin.style" FileName="WHITE1~1.STY|White11.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\White11.Lin.style" SelfReg="false"/>
-    <ROW File="White11.Mac.style" Component_="Coral.Lin.style" FileName="WHITE1~2.STY|White11.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\White11.Mac.style" SelfReg="false"/>
-    <ROW File="White11.Win.style" Component_="Coral.Lin.style" FileName="WHITE1~3.STY|White11.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Style\White11.Win.style" SelfReg="false"/>
     <ROW File="repBankP.fr3" Component_="repAnent0.fr3" FileName="repBankP.fr3" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Rep\repBankP.fr3" SelfReg="false"/>
     <ROW File="SRepProdAgnA4.fr3" Component_="repAnent0.fr3" FileName="SREPPR~4.FR3|SRepProdAgnA4.fr3" Version="65535.65535.65535.65535" Attributes="0" SourcePath="..\..\..\..\..\..\..\Bazar2\Rep\SRepProdAgnA4.fr3" SelfReg="false"/>
+    <ROW File="material.style" Component_="Coral.Lin.style" FileName="MATERI~1.STY|material.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\material.style" SelfReg="false"/>
+    <ROW File="RegalBlueClear.Lin.style" Component_="Coral.Lin.style" FileName="REGALB~1.STY|RegalBlueClear.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\RegalBlueClear.Lin.style" SelfReg="false"/>
+    <ROW File="RegalBlueClear.Mac.style" Component_="Coral.Lin.style" FileName="REGALB~2.STY|RegalBlueClear.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\RegalBlueClear.Mac.style" SelfReg="false"/>
+    <ROW File="RegalBlueClear.Win.style" Component_="Coral.Lin.style" FileName="REGALB~3.STY|RegalBlueClear.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\RegalBlueClear.Win.style" SelfReg="false"/>
+    <ROW File="UbuntuDarkClear.Lin.style" Component_="Coral.Lin.style" FileName="UBUNTU~4.STY|UbuntuDarkClear.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\UbuntuDarkClear.Lin.style" SelfReg="false"/>
+    <ROW File="UbuntuDarkClear.Mac.style" Component_="Coral.Lin.style" FileName="UBUNTU~5.STY|UbuntuDarkClear.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\UbuntuDarkClear.Mac.style" SelfReg="false"/>
+    <ROW File="UbuntuDarkClear.Win.style" Component_="Coral.Lin.style" FileName="UBUNTU~6.STY|UbuntuDarkClear.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\UbuntuDarkClear.Win.style" SelfReg="false"/>
+    <ROW File="Coral.Lin.style" Component_="Coral.Lin.style" FileName="CORALL~1.STY|Coral.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Coral.Lin.style" SelfReg="false"/>
+    <ROW File="Coral.Mac.style" Component_="Coral.Lin.style" FileName="CORALM~1.STY|Coral.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Coral.Mac.style" SelfReg="false"/>
+    <ROW File="Coral.Win.style" Component_="Coral.Lin.style" FileName="CORALW~1.STY|Coral.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Coral.Win.style" SelfReg="false"/>
+    <ROW File="DarkBlue.Lin.style" Component_="Coral.Lin.style" FileName="DARKBL~1.STY|DarkBlue.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\DarkBlue.Lin.style" SelfReg="false"/>
+    <ROW File="DarkBlue.Mac.style" Component_="Coral.Lin.style" FileName="DARKBL~2.STY|DarkBlue.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\DarkBlue.Mac.style" SelfReg="false"/>
+    <ROW File="DarkBlue.Win.style" Component_="Coral.Lin.style" FileName="DARKBL~3.STY|DarkBlue.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\DarkBlue.Win.style" SelfReg="false"/>
+    <ROW File="DarkPearl.Lin.style" Component_="Coral.Lin.style" FileName="DARKPE~1.STY|DarkPearl.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\DarkPearl.Lin.style" SelfReg="false"/>
+    <ROW File="DarkPearl.Mac.style" Component_="Coral.Lin.style" FileName="DARKPE~2.STY|DarkPearl.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\DarkPearl.Mac.style" SelfReg="false"/>
+    <ROW File="DarkPearl.Win.style" Component_="Coral.Lin.style" FileName="DARKPE~3.STY|DarkPearl.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\DarkPearl.Win.style" SelfReg="false"/>
+    <ROW File="DarkWin11.Lin.style" Component_="Coral.Lin.style" FileName="DARKWI~1.STY|DarkWin11.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\DarkWin11.Lin.style" SelfReg="false"/>
+    <ROW File="DarkWin11.Mac.style" Component_="Coral.Lin.style" FileName="DARKWI~2.STY|DarkWin11.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\DarkWin11.Mac.style" SelfReg="false"/>
+    <ROW File="DarkWin11.win.style" Component_="Coral.Lin.style" FileName="DARKWI~3.STY|DarkWin11.win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\DarkWin11.win.style" SelfReg="false"/>
+    <ROW File="Gnome.Lin.style" Component_="Coral.Lin.style" FileName="GNOMEL~1.STY|Gnome.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Gnome.Lin.style" SelfReg="false"/>
+    <ROW File="Gnome.Mac.style" Component_="Coral.Lin.style" FileName="GNOMEM~1.STY|Gnome.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Gnome.Mac.style" SelfReg="false"/>
+    <ROW File="Gnome.Win.style" Component_="Coral.Lin.style" FileName="GNOMEW~1.STY|Gnome.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Gnome.Win.style" SelfReg="false"/>
+    <ROW File="Green.Lin.style" Component_="Coral.Lin.style" FileName="GREENL~1.STY|Green.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Green.Lin.style" SelfReg="false"/>
+    <ROW File="Green.Mac.style" Component_="Coral.Lin.style" FileName="GREENM~1.STY|Green.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Green.Mac.style" SelfReg="false"/>
+    <ROW File="Green.Win.style" Component_="Coral.Lin.style" FileName="GREENW~1.STY|Green.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Green.Win.style" SelfReg="false"/>
+    <ROW File="GreenDark.Lin.style" Component_="Coral.Lin.style" FileName="GREEND~1.STY|GreenDark.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\GreenDark.Lin.style" SelfReg="false"/>
+    <ROW File="GreenDark.Mac.style" Component_="Coral.Lin.style" FileName="GREEND~2.STY|GreenDark.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\GreenDark.Mac.style" SelfReg="false"/>
+    <ROW File="GreenDark.Win.style" Component_="Coral.Lin.style" FileName="GREEND~3.STY|GreenDark.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\GreenDark.Win.style" SelfReg="false"/>
+    <ROW File="Gulf.Lin.style" Component_="Coral.Lin.style" FileName="GULFLI~1.STY|Gulf.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Gulf.Lin.style" SelfReg="false"/>
+    <ROW File="Gulf.Mac.style" Component_="Coral.Lin.style" FileName="GULFMA~1.STY|Gulf.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Gulf.Mac.style" SelfReg="false"/>
+    <ROW File="Gulf.Win.style" Component_="Coral.Lin.style" FileName="GULFWI~1.STY|Gulf.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Gulf.Win.style" SelfReg="false"/>
+    <ROW File="Neon.Lin.style" Component_="Coral.Lin.style" FileName="NEONLI~1.STY|Neon.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Neon.Lin.style" SelfReg="false"/>
+    <ROW File="Neon.Mac.style" Component_="Coral.Lin.style" FileName="NEONMA~1.STY|Neon.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Neon.Mac.style" SelfReg="false"/>
+    <ROW File="Neon.Win.style" Component_="Coral.Lin.style" FileName="NEONWI~1.STY|Neon.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Neon.Win.style" SelfReg="false"/>
+    <ROW File="Nero.Lin.style" Component_="Coral.Lin.style" FileName="NEROLI~1.STY|Nero.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Nero.Lin.style" SelfReg="false"/>
+    <ROW File="Nero.Mac.style" Component_="Coral.Lin.style" FileName="NEROMA~1.STY|Nero.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Nero.Mac.style" SelfReg="false"/>
+    <ROW File="Nero.Win.style" Component_="Coral.Lin.style" FileName="NEROWI~1.STY|Nero.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Nero.Win.style" SelfReg="false"/>
+    <ROW File="Ubuntu.Lin.style" Component_="Coral.Lin.style" FileName="UBUNTU~1.STY|Ubuntu.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Ubuntu.Lin.style" SelfReg="false"/>
+    <ROW File="Ubuntu.Mac.style" Component_="Coral.Lin.style" FileName="UBUNTU~2.STY|Ubuntu.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Ubuntu.Mac.style" SelfReg="false"/>
+    <ROW File="Ubuntu.Win.style" Component_="Coral.Lin.style" FileName="UBUNTU~3.STY|Ubuntu.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\Ubuntu.Win.style" SelfReg="false"/>
+    <ROW File="White11.Lin.style" Component_="Coral.Lin.style" FileName="WHITE1~1.STY|White11.Lin.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\White11.Lin.style" SelfReg="false"/>
+    <ROW File="White11.Mac.style" Component_="Coral.Lin.style" FileName="WHITE1~2.STY|White11.Mac.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\White11.Mac.style" SelfReg="false"/>
+    <ROW File="White11.Win.style" Component_="Coral.Lin.style" FileName="WHITE1~3.STY|White11.Win.style" Version="65535.65535.65535.65535" Attributes="0" SourcePath="Style\White11.Win.style" SelfReg="false"/>
+    <ROW File="Bazar.VisualElementsManifest.xml" Component_="Bazar.VisualElementsManifest.xml" FileName="BAZARV~1.XML|Bazar.VisualElementsManifest.xml" Version="65535.65535.65535.65535" Attributes="0" SourcePath="&lt;AI_RES&gt;app.VisualElementsManifest.xml" SelfReg="false"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.AiPersistentDataComponent">
     <ROW PersistentRow="NetDocs.cer" Type="0" Condition="1"/>
@@ -183,6 +195,20 @@
     <ROW Fragment="Validation.aip" Path="&lt;AI_FRAGS&gt;Validation.aip"/>
     <ROW Fragment="WelcomeDlg.aip" Path="&lt;AI_THEMES&gt;appinstaller\fragments\WelcomeDlg.aip"/>
   </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.GenericXmlAttributeComponent">
+    <ROW XmlAttribute="BackgroundColor" XmlElement="VisualElements" Name="BackgroundColor" Flags="0" Order="0" Value="System default"/>
+    <ROW XmlAttribute="Executable" XmlElement="VisualElements" Name="Executable" Flags="0" Order="0" FileId="Bazar.exe"/>
+    <ROW XmlAttribute="ForegroundText" XmlElement="VisualElements" Name="ForegroundText" Flags="0" Order="0" Value="light"/>
+    <ROW XmlAttribute="ShowNameOnSquare150x150Logo" XmlElement="VisualElements" Name="ShowNameOnSquare150x150Logo" Flags="0" Order="0" Value="on"/>
+    <ROW XmlAttribute="xmlnsxsi" XmlElement="Application" Name="xmlns:xsi" Flags="0" Order="0" Value="http://www.w3.org/2001/XMLSchema-instance"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.GenericXmlElementComponent">
+    <ROW XmlElement="Application" Name="Application" Order="0" Flags="0" Type="53"/>
+    <ROW XmlElement="VisualElements" ParentElement="Application" Name="VisualElements" Order="1" Flags="0" Type="0"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.GenericXmlFileComponent">
+    <ROW XmlFile="Bazar.VisualElementsManifest.xml" FileName="Bazar.VisualElementsManifest.xml" RootElement="Application" Flags="89" Version="1.0" Encoding="UTF-8" IndentUnits="2"/>
+  </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiActionTextComponent">
     <ROW Action="AI_AiBackupImmediate" Description="Подготовка операции резервного копирования" DescriptionLocId="ActionText.Description.AI_AiBackupImmediate" Template="Путь: [1]" TemplateLocId="ActionText.Template.AI_AiBackupImmediate"/>
     <ROW Action="AI_AiBackupRollback" Description="Откат резервного копирования" DescriptionLocId="ActionText.Description.AI_AiBackupRollback" Template="Путь: [1]" TemplateLocId="ActionText.Template.AI_AiBackupRollback"/>
@@ -212,10 +238,14 @@
     <ROW Name="MainIcon.png" SourcePath="MainIcon.png"/>
     <ROW Name="Prereq.dll" SourcePath="&lt;AI_CUSTACTS&gt;Prereq.dll"/>
     <ROW Name="ResourceCleaner.dll" SourcePath="&lt;AI_CUSTACTS&gt;ResourceCleaner.dll"/>
+    <ROW Name="ShortcutFlags.dll" SourcePath="&lt;AI_CUSTACTS&gt;ShortcutFlags.dll"/>
     <ROW Name="aicustact.dll" SourcePath="&lt;AI_CUSTACTS&gt;aicustact.dll"/>
     <ROW Name="aipackagechainer.exe" SourcePath="&lt;AI_CUSTACTS&gt;aipackagechainer.exe" DigSign="true"/>
     <ROW Name="file_deleter.ps1" SourcePath="&lt;AI_SCRIPTS&gt;file_deleter.ps1"/>
     <ROW Name="lzmaextractor.dll" SourcePath="&lt;AI_CUSTACTS&gt;lzmaextractor.dll"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiConditionComponent">
+    <ROW Feature_="TileAssets_DefaultBuild" Level="4" Condition="VersionNT &lt; 603"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiControlComponent">
     <ROW Dialog_="MaintenanceWelcomeDlg" Control="MaintenanceWelcomeDlgDialogInitializer" Type="DialogInitializer" X="0" Y="0" Width="0" Height="0" Attributes="0" Order="-1" TextLocId="-" HelpLocId="-" ExtDataLocId="-"/>
@@ -291,6 +321,7 @@
     <ROW Action="AI_AiRestoreDeferredImpersonate" Type="9217" Source="ResourceCleaner.dll" Target="OnAiRestoreDeferredImpersonate"/>
     <ROW Action="AI_AiRestoreRollback" Type="11521" Source="ResourceCleaner.dll" Target="OnAiRestoreRollback" WithoutSeq="true"/>
     <ROW Action="AI_AppSearchEx" Type="1" Source="Prereq.dll" Target="DoAppSearchEx"/>
+    <ROW Action="AI_ApplyShortcutFlags" Type="3073" Source="ShortcutFlags.dll" Target="UpdateShortcutFlags" WithoutSeq="true"/>
     <ROW Action="AI_BACKUP_AI_SETUPEXEPATH" Type="51" Source="AI_SETUPEXEPATH_ORIGINAL" Target="[AI_SETUPEXEPATH]"/>
     <ROW Action="AI_ChooseTextStyles" Type="1" Source="aicustact.dll" Target="ChooseTextStyles"/>
     <ROW Action="AI_CleanPrePrereq" Type="65" Source="Prereq.dll" Target="CleanPrereq" WithoutSeq="true"/>
@@ -320,6 +351,10 @@
     <ROW Action="AI_MigrateInstallerProps" Type="1" Source="aicustact.dll" Target="MigrateInstallerProps"/>
     <ROW Action="AI_PREPARE_UPGRADE" Type="65" Source="aicustact.dll" Target="PrepareUpgrade"/>
     <ROW Action="AI_PRESERVE_INSTALL_TYPE" Type="65" Source="aicustact.dll" Target="PreserveInstallType"/>
+    <ROW Action="AI_PinShortcuts" Type="1" Source="ShortcutFlags.dll" Target="PinShortcuts"/>
+    <ROW Action="AI_PinToStartScreen" Type="1025" Source="ShortcutFlags.dll" Target="PinToStartScreen" WithoutSeq="true"/>
+    <ROW Action="AI_PinToTaskbar" Type="1025" Source="ShortcutFlags.dll" Target="PinToTaskbar" WithoutSeq="true"/>
+    <ROW Action="AI_PrepareShortcutFlags" Type="1" Source="ShortcutFlags.dll" Target="PrepareActionData"/>
     <ROW Action="AI_RESTORE_AI_SETUPEXEPATH" Type="51" Source="AI_SETUPEXEPATH" Target="[AI_SETUPEXEPATH_ORIGINAL]"/>
     <ROW Action="AI_RESTORE_LOCATION" Type="65" Source="aicustact.dll" Target="RestoreLocation"/>
     <ROW Action="AI_RemoveExternalUIStub" Type="1" Source="ExternalUICleaner.dll" Target="RemoveExternalUIStub"/>
@@ -331,6 +366,9 @@
     <ROW Action="AI_RollbackPrereq" Type="65" Source="Prereq.dll" Target="RollbackPrereq" WithoutSeq="true"/>
     <ROW Action="AI_SHOW_LOG" Type="65" Source="aicustact.dll" Target="LaunchLogFile" WithoutSeq="true"/>
     <ROW Action="AI_STORE_LOCATION" Type="51" Source="ARPINSTALLLOCATION" Target="[APPDIR]"/>
+    <ROW Action="AI_UnpinFromStartScreen" Type="1025" Source="ShortcutFlags.dll" Target="UnpinFromStartScreen" WithoutSeq="true"/>
+    <ROW Action="AI_UnpinFromTaskbar" Type="1025" Source="ShortcutFlags.dll" Target="UnpinFromTaskbar" WithoutSeq="true"/>
+    <ROW Action="AI_UnpinShortcuts" Type="1" Source="ShortcutFlags.dll" Target="UnpinShortcuts"/>
     <ROW Action="AI_VerifyPrePrereq" Type="1" Source="Prereq.dll" Target="VerifyPrePrereq"/>
     <ROW Action="AI_VerifyPrereq" Type="1" Source="Prereq.dll" Target="VerifyPrereq"/>
     <ROW Action="SET_APPDIR" Type="307" Source="APPDIR" Target="[ProgramFilesFolder][Manufacturer]\[ProductName]" MultiBuildTarget="DefaultBuild:[ProgramFiles64Folder][Manufacturer]\[ProductName]"/>
@@ -351,6 +389,7 @@
     <ROW Feature_="MainFeature" Component_="Coral.Lin.style"/>
     <ROW Feature_="MainFeature" Component_="AI_CustomARPName"/>
     <ROW Feature_="A918597FE054CCCB65ABDBA0AD8F63C" Component_="A918597FE054CCCB65ABDBA0AD8F63C"/>
+    <ROW Feature_="TileAssets_DefaultBuild" Component_="Bazar.VisualElementsManifest.xml"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiIconsComponent">
     <ROW Name="Bazar.exe" SourcePath="Bazar.exe" Index="0"/>
@@ -389,6 +428,9 @@
     <ROW Action="AI_AiBackupRollbackImpersonate" Sequence="1501"/>
     <ROW Action="AI_AiRestoreDeferredImpersonate" Sequence="6598"/>
     <ROW Action="AI_AiRestoreDeferred" Sequence="6599"/>
+    <ROW Action="AI_PrepareShortcutFlags" Condition="(VersionNT &gt; 501) AND ((NOT Installed) OR (Installed AND (REMOVE&lt;&gt;&quot;ALL&quot;) AND (AI_INSTALL_MODE&lt;&gt;&quot;Remove&quot;)))" Sequence="4501"/>
+    <ROW Action="AI_PinShortcuts" Condition="(VersionNT &gt; 600) AND ((NOT Installed) OR (Installed AND (REMOVE&lt;&gt;&quot;ALL&quot;) AND (AI_INSTALL_MODE&lt;&gt;&quot;Remove&quot;)))" Sequence="6499"/>
+    <ROW Action="AI_UnpinShortcuts" Condition="(VersionNT &gt; 600) AND (REMOVE = &quot;ALL&quot;)" Sequence="3199"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiInstallUISequenceComponent">
     <ROW Action="AI_PRESERVE_INSTALL_TYPE" Sequence="199"/>
@@ -469,7 +511,7 @@
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiShortsComponent">
     <ROW Shortcut="Bazar" Directory_="DesktopFolder" Name="Базар" Component_="Bazar.exe" Target="[#Bazar.exe]" Description="Рабочее место продавца" Hotkey="0" Icon_="Bazar.exe" IconIndex="0" ShowCmd="1" WkDir="APPDIR"/>
-    <ROW Shortcut="Bazar_1" Directory_="SHORTCUTDIR" Name="Базар" Component_="Bazar.exe" Target="[#Bazar.exe]" Description="Рабочее место продавца" Hotkey="0" Icon_="Bazar.exe" IconIndex="0" ShowCmd="1" WkDir="APPDIR"/>
+    <ROW Shortcut="Bazar_1" Directory_="SHORTCUTDIR" Name="Базар" Component_="Bazar.exe" Target="[#Bazar.exe]" Description="Рабочее место продавца" Hotkey="0" Icon_="Bazar.exe" IconIndex="0" ShowCmd="1" WkDir="APPDIR" CustomFlags="4"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiTextStyleComponent">
     <ROW TextStyle="DescriptionFontLight" FaceName="Segoe UI" Size="10" Color="0" MultiBuildColor="DefaultBuild:16777215" StyleBits="0" MsiKey="DescriptionFontLight"/>
@@ -498,5 +540,6 @@
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.SynchronizedFolderComponent">
     <ROW Directory_="Rep_Dir" SourcePath="..\..\..\..\..\..\..\Bazar2\Rep" Feature="MainFeature" ExcludePattern="*~|#*#|%*%|._|CVS|.cvsignore|SCCS|vssver.scc|mssccprj.scc|vssver2.scc|.svn|.DS_Store" ExcludeFlags="6" FileAddOptions="4"/>
+    <ROW Directory_="Style_Dir" SourcePath="Style" Feature="MainFeature" ExcludePattern="*~|#*#|%*%|._|CVS|.cvsignore|SCCS|vssver.scc|mssccprj.scc|vssver2.scc|.svn|.DS_Store" ExcludeFlags="6" FileAddOptions="4"/>
   </COMPONENT>
 </DOCUMENT>
