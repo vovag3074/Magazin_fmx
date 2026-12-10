@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../helpproject.xsl" ?>
+<topic template="Default" modified="2026-12-09T12:36:19.715Z" lasteditedby="vovag" version="2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../helpproject.xsd">
+  <title>Прием на магазин</title>
+  <body>
+    <header>
+      <para styleclass="Heading1">Прием на магазин</para>
+    </header>
+    <para styleclass="Normal">Этот раздел предназначен для приема товара с производства на точку продажи</para>
+    <para styleclass="Normal"><image src="imInpTov.png" imagestyleclass="Default" scale="52.25%" width="799" height="436" styleclass="Image Caption" figurelistinclude="0"></image></para>
+    <para styleclass="Normal"></para>
+  </body>
+</topic>
