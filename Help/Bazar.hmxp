@@ -46,77 +46,75 @@
     </helpwindows>
     <styleclasses>
       <styleclass name="Normal" shortcut="0">
-        <style-set media="screen" type="text">font-family:'Segoe UI'; font-size:11pt; letter-spacing:normal;</style-set>
+        <style-set media="screen" type="text">font-family:'Segoe UI'; font-size:11pt; letter-spacing:normal; </style-set>
       </styleclass>
       <styleclass name="Body Text" parentclass="Normal" shortcut="114">
-        <style-set media="screen" type="para">margin-bottom:10px;</style-set>
+        <style-set media="screen" type="para">margin-bottom:10px; </style-set>
       </styleclass>
       <styleclass name="Callouts" parentclass="Normal" shortcut="0">
-        <style-set media="screen" type="para">margin-bottom:5px;</style-set>
-        <style-set media="screen" type="text">font-family:Verdana; font-size:10pt; letter-spacing:-1px;</style-set>
+        <style-set media="screen" type="para">margin-bottom:5px; </style-set>
+        <style-set media="screen" type="text">font-family:Verdana; font-size:10pt; letter-spacing:-1px; </style-set>
       </styleclass>
       <styleclass name="Code Example" parentclass="Normal" shortcut="0">
-        <style-set media="screen" type="para">white-space:nowrap;</style-set>
-        <style-set media="screen" type="text">font-family:'Courier New'; font-size:10pt;</style-set>
+        <style-set media="screen" type="para">white-space:nowrap; </style-set>
+        <style-set media="screen" type="text">font-family:'Courier New'; font-size:10pt; </style-set>
       </styleclass>
       <styleclass name="Comment" parentclass="Normal" shortcut="0">
-        <style-set media="screen" type="para">text-align:center;</style-set>
+        <style-set media="screen" type="para">text-align:center; </style-set>
       </styleclass>
-      <styleclass name="Heading1" parentclass="Normal" nextclass="Normal" shortcut="119">
-        <style-set media="screen" type="para">page-break-after:avoid;</style-set>
-        <style-set media="screen" type="text">font-size:16pt; font-weight:bold; color:#ffffff;</style-set>
+      <styleclass name="Heading1" parentclass="Normal" shortcut="119">
+        <style-set media="screen" type="text">font-size:16pt; font-weight:bold; </style-set>
       </styleclass>
-      <styleclass name="Heading1 Black" parentclass="Heading1" nextclass="Normal" shortcut="0">
-        <style-set media="screen" type="text">color:#000000;</style-set>
-      </styleclass>
+      <styleclass name="Heading1 Black" parentclass="Heading1" nextclass="Normal" shortcut="0"/>
       <styleclass name="Heading2" parentclass="Heading1 Black" nextclass="Normal" shortcut="0">
-        <style-set media="screen" type="text">font-size:14pt;</style-set>
+        <style-set media="screen" type="text">font-size:14pt; </style-set>
       </styleclass>
       <styleclass name="Heading3" parentclass="Heading2" nextclass="Normal" shortcut="0">
-        <style-set media="screen" type="text">font-size:12pt;</style-set>
+        <style-set media="screen" type="text">font-size:12pt; </style-set>
       </styleclass>
       <styleclass name="Image Caption" parentclass="Normal" shortcut="0">
-        <style-set media="screen" type="text">font-style:italic;</style-set>
+        <style-set media="screen" type="text">font-style:italic; </style-set>
       </styleclass>
       <styleclass name="Notes" parentclass="Normal" shortcut="0">
-        <style-set media="screen" type="text">font-style:italic;</style-set>
+        <style-set media="screen" type="text">font-style:italic; </style-set>
       </styleclass>
       <styleclass name="NotesBox" parentclass="Notes" shortcut="0">
-        <style-set media="screen" type="para">margin-top:10px;</style-set>
+        <style-set media="screen" type="para">margin-top:10px; </style-set>
       </styleclass>
       <styleclass name="Popup Box" parentclass="Normal" shortcut="0">
-        <style-set media="screen" type="text">font-size:9pt;</style-set>
+        <style-set media="screen" type="text">font-size:9pt; </style-set>
       </styleclass>
       <styleclass name="SeeAlso" parentclass="Normal" nextclass="Normal" shortcut="0">
-        <style-set media="screen" type="para">margin-top:10px; page-break-after:avoid;</style-set>
-        <style-set media="screen" type="text">font-family:'Segoe UI Semibold'; font-size:12pt;</style-set>
-        <style-set media="print" type="text">font-size:12pt; font-weight:bold; font-style:italic;</style-set>
+        <style-set media="screen" type="para">margin-top:10px; page-break-after:avoid; </style-set>
+        <style-set media="screen" type="text">font-family:'Segoe UI Semibold'; font-size:12pt; </style-set>
+        <style-set media="print" type="para"/>
+        <style-set media="print" type="text">font-size:12pt; font-weight:bold; font-style:italic; </style-set>
       </styleclass>
       <styleclass name="Tip Body" parentclass="Normal" shortcut="0">
-        <style-set media="screen" type="text">font-family:Verdana; letter-spacing:-1px;</style-set>
-        <style-set media="print" type="text">font-size:9pt;</style-set>
+        <style-set media="screen" type="text">font-family:Verdana; letter-spacing:-1px; </style-set>
+        <style-set media="print" type="text">font-size:9pt; </style-set>
       </styleclass>
       <styleclass name="Tip Heading" parentclass="Normal" nextclass="Body Text HowTo" shortcut="0">
-        <style-set media="screen" type="text">font-family:Tahoma; font-weight:bold;</style-set>
+        <style-set media="screen" type="text">font-family:Tahoma; font-weight:bold; </style-set>
       </styleclass>
       <styleclass name="T_Code" shortcut="24643">
-        <style-set media="screen" type="text">font-family:'Courier New'; font-size:11pt; letter-spacing:-1px;</style-set>
+        <style-set media="screen" type="text">font-family:'Courier New'; font-size:11pt; letter-spacing:-1px; </style-set>
       </styleclass>
       <styleclass name="T_Emphasis" shortcut="0">
-        <style-set media="screen" type="text">font-family:'Segoe UI'; font-size:10pt; font-weight:bold; font-style:normal; text-transform:none; vertical-align:baseline; color:#000000; background-color:transparent; letter-spacing:normal; letter-scaling:100%;</style-set>
+        <style-set media="screen" type="text">font-family:'Segoe UI'; font-size:10pt; font-weight:bold; font-style:normal; text-transform:none; vertical-align:baseline; color:#000000; background-color:transparent; letter-spacing:normal; letter-scaling:100%; </style-set>
       </styleclass>
       <styleclass name="T_Entry" shortcut="24645">
-        <style-set media="screen" type="text">font-family:'Courier New'; font-size:11pt; font-weight:bold; font-style:normal; letter-spacing:-1px;</style-set>
+        <style-set media="screen" type="text">font-family:'Courier New'; font-size:11pt; font-weight:bold; font-style:normal; letter-spacing:-1px; </style-set>
       </styleclass>
       <styleclass name="T_Entry 10pt" parentclass="T_Entry" shortcut="0">
-        <style-set media="screen" type="text">font-size:10pt; font-style:italic;</style-set>
+        <style-set media="screen" type="text">font-size:10pt; font-style:italic; </style-set>
       </styleclass>
       <styleclass name="T_Menu" shortcut="24653">
-        <style-set media="screen" type="text">font-family:'Segoe UI Semibold'; font-size:11pt; font-weight:normal; font-style:normal; color:#000000; letter-spacing:normal;</style-set>
+        <style-set media="screen" type="text">font-family:'Segoe UI Semibold'; font-size:11pt; font-weight:normal; font-style:normal; color:#000000; letter-spacing:normal; </style-set>
       </styleclass>
       <styleclass name="T_Menu 10p" parentclass="T_Menu" shortcut="0"/>
       <tablestyleclass name="Default">
-        <style-set media="screen">width:auto; cell-padding:0px; cell-spacing:0px; page-break-inside:auto; border-width:0px; border-spacing:0px; cell-border-width:0px; border-style:none; background-color:none; head-row-background-color:none; alt-row-background-color:none;</style-set>
+        <style-set media="screen">width:auto; cell-padding:0px; cell-spacing:0px; page-break-inside:auto; border-width:0px; border-spacing:0px; cell-border-width:0px; border-style:none; background-color:none; head-row-background-color:none; alt-row-background-color:none; </style-set>
       </tablestyleclass>
       <imagestyleclass name="Default"/>
     </styleclasses>
@@ -129,7 +127,7 @@
       <config-value name="lcid" translate="true">ru</config-value>
       <config-value name="charset" translate="true">RUSSIAN_CHARSET</config-value>
       <config-value name="deffont">font-family:Tahoma; font-size:10pt; color:#000000;</config-value>
-      <config-value name="autohelpstart">0</config-value>
+      <config-value name="autohelpstart">10</config-value>
       <config-value name="autohelpincrement">1</config-value>
       <config-value name="autohelpanchor">0</config-value>
       <config-value name="searchpath">.\</config-value>
@@ -149,6 +147,7 @@
       <config-value name="title" translate="true">Рабочее место продавца</config-value>
       <config-value name="contents">id_About</config-value>
       <config-value name="bidimode">0</config-value>
+      <config-value name="mustcalculatefiguretables">0</config-value>
     </config-group>
     <config-group name="pdf">
       <config-value name="style">0</config-value>
@@ -191,7 +190,7 @@
       <config-value name="jpgquality">90</config-value>
       <config-value name="htmlpopup">3</config-value>
       <config-value name="topiceditor">0</config-value>
-      <config-value name="topicsimpleheadercolor">#4D4D4D</config-value>
+      <config-value name="topicsimpleheadercolor">#CCDAE4</config-value>
       <config-value name="topicsimpletextcolor">#FFFFFF</config-value>
       <config-value name="topicsimplebuttons">1</config-value>
       <config-group name="TOPICSIMPLEBUTTON1">
@@ -222,7 +221,46 @@
 <body>
 
 <IF_TOPIC_HEADER>
-<table role="presentation" style="width:100%; border:none; border-spacing:0px; padding:5px; background:#4D4D4D">
+<table role="presentation" style="width:100%; border:none; border-spacing:0px; padding:5px; background:#CCDAE4">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <%TOPIC_HEADER%>
+    </td>
+    <td style="text-align:right">
+     <a href="<%HREF_DEFAULT_PAGE%>">В начало</a>&nbsp;
+     <IF_PREVIOUS_PAGE><a href="<%HREF_PREVIOUS_PAGE%>">Назад</a>&nbsp;</IF_PREVIOUS_PAGE>
+     <IF_NEXT_PAGE><a href="<%HREF_NEXT_PAGE%>">Вперед</a></IF_NEXT_PAGE>
+    </td>
+  </tr>
+</table>
+</IF_TOPIC_HEADER>
+
+<!-- Placeholder for topic body. -->
+<table role="presentation" style="width:100%;border:none;border-spacing:0px"><tr style="vertical-align:top"><td style="text-align:left;padding:5px">
+<%TOPIC_TEXT%>
+</td></tr></table>
+
+</body>
+</html>]]></config-value>
+        <config-value name="NewTemplate" translate="true"><![CDATA[<%DOCTYPE%>
+<html lang="<%XMLLANG%>">
+<head>
+   <title><%TOPIC_TITLE%></title>
+   <meta name="generator" content="Help+Manual" />
+   <meta name="keywords" content="<%TOPIC_KEYWORDS%>" />
+   <meta http-equiv="Content-Type" content="text/html; charset=<%DOCCHARSET%>" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <meta name="description" content="<%TOPIC_DESCRIPTION%>" />
+   <meta name="picture" content="<%TOPIC_PICTURE%>" />
+   <link type="text/css" href="<%STYLESHEET%>" rel="stylesheet" />
+   <style type="text/css">
+     body { margin: 0px; background: #FFFFFF; }
+   </style>
+</head>
+<body>
+
+<IF_TOPIC_HEADER>
+<table role="presentation" style="width:100%; border:none; border-spacing:0px; padding:5px; background:#CCDAE4">
   <tr style="vertical-align:middle">
     <td style="text-align:left">
       <%TOPIC_HEADER%>
@@ -390,6 +428,11 @@
     </config-group>
     <config-group name="user">
       <config-group name="vovag">
+        <config-group name="project">
+          <config-value name="lastexport">9</config-value>
+        </config-group>
+      </config-group>
+      <config-group name="Владимир">
         <config-group name="project">
           <config-value name="lastexport">9</config-value>
         </config-group>
