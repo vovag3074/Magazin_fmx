@@ -1227,6 +1227,13 @@
                         <Overwrite>true</Overwrite>
                     </Platform>
                 </DeployFile>
+                <DeployFile LocalName="ShoesMaster.zhelp" Configuration="Release" Class="File">
+                    <Platform Name="OSX64">
+                        <RemoteDir>Contents\MacOS\</RemoteDir>
+                        <RemoteName>ShoesMaster.zhelp</RemoteName>
+                        <Overwrite>true</Overwrite>
+                    </Platform>
+                </DeployFile>
                 <DeployFile LocalName="Style\Coral.Lin.style" Configuration="Release" Class="File">
                     <Platform Name="Linux64">
                         <RemoteDir>.\Style</RemoteDir>

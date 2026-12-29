@@ -61,7 +61,7 @@ type
     tmIdle: TTimer;
     TMSFNCToolBarSeparator4: TTMSFNCToolBarSeparator;
     btZak: TTMSFNCToolBarButton;
-    TMSFNCHint1: TTMSFNCHint;
+    myHint: TTMSFNCHint;
     mySave: TAESEncryption;
     lbStatus: TLabel;
     ActionList1: TActionList;
@@ -335,6 +335,7 @@ begin
   ZiphelpViewer := TZiphelpViewer.Create(nil);
   ZiphelpViewer.Caption:='Рабочее место продавца';
   myHelp.OnShowHelp := ZiphelpShowHelp;
+  myHint.Font.Size:=12;
 end;
 
 function TfmMain.GetTranID: string;
