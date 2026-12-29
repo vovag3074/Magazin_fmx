@@ -30,6 +30,10 @@ type
     procedure TMSFNCButton1Click(Sender: TObject);
     procedure tlSizeSelectCell(Sender: TObject; AStartCell, AEndCell,
       AFocusedCell: TTMSFNCDataGridCellCoord);
+    procedure tlSizeGetInplaceEditorProperties(Sender: TObject;
+      ACell: TTMSFNCDataGridCellCoord;
+      AInplaceEditor: TTMSFNCDataGridInplaceEditor;
+      AInplaceEditorType: TTMSFNCDataGridInplaceEditorType);
   private
     { Private declarations }
     FMod: Integer;
@@ -99,6 +103,20 @@ begin
       qList.Next;
     until (qList.Eof);
     tlSize.FocusedCell := MakeCell(1, 1);
+  end;
+end;
+
+procedure TfmSetSize.tlSizeGetInplaceEditorProperties(Sender: TObject;
+  ACell: TTMSFNCDataGridCellCoord; AInplaceEditor: TTMSFNCDataGridInplaceEditor;
+  AInplaceEditorType: TTMSFNCDataGridInplaceEditorType);
+var
+  E: TTMSFNCDataGridEdit;
+begin
+  if AInplaceEditor is TTMSFNCDataGridEdit then
+  begin
+    E := TTMSFNCDataGridEdit(AInplaceEditor);
+    E.StyledSettings := E.StyledSettings - [TStyledSetting.FontColor];
+    E.FontColor := TAlphaColors.White;
   end;
 end;
 

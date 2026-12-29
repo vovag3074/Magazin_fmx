@@ -56,10 +56,10 @@ object fmSetSize: TfmSetSize
     object TMSFNCButton1: TTMSFNCButton
       Bitmap.PNG = {
         89504E470D0A1A0A0000000D4948445200000018000000180806000000E0773D
-        F80000000473424954080808087C08648800000271494441544889C595CD6B13
-        5114C5CF7D53AB4950287EA50A26587063A17425B108AECCDA458296C4ECAC36
-        0511BAF03F7013572606BA6C43C1042D6E535DB42E5257A5903FA001C12C0A52
-        A56913FBE6B8E84C9C269349AB14CFEA7DCDB9F7FEE67D00272CE9B720568C19
+        F80000000473424954080808087C08648800000271494441544889C595BD6B53
+        6114C69FF3DE5A4DA243F12B5530C1828B85D24962119CCCEC90A025319BD5A6
+        204207FF0397389918E8D88682095A5C531D5A87D4A914F207342098A1205A9A
+        36B1EF7D1C7A6FBC4D6E6E5AA5F84CEFD77DCE39BFFB7E00272CE9B720568C19
         C1D0E9516DCA3804410000513714D7EBB566B5142FE9BF0A30BB910CEC343823
         228F01847B2CDB243917F04B3633B6B073E4004FBF24EE08655E444224292202
         00CEB6B34FB246E1A3FCADC2E74E2FD53990AE24E202298B48A857755D598A84
@@ -67,16 +67,16 @@ object fmSetSize: TfmSetSize
         B0F442840E5C7E1F46ED7FD246D4D843FA38587A4944428D3DA4EDBE82B51541
         4CD1929D9157FB60801592D5AE75C454AC1833DA012E5CF3DD0410164B56269E
         6D824B9777BFDE85C9972EEBC296A78548307E1C0CA669BEDF3ADB9CFCE6BB7A
-        034A65DC591D782AEB8B600F14AF859C21B9EF185FDA3AD79C1CDA1EB86EC058
-        06187443697B2ABB34371426F1331729E4414942F00BE487FD01DF838B3FCE8C
-        0CA8539F0006BD50FEA980A8BB55A9145E3CA94C3E7F13997F4B8DA8F17DE8E1
-        60AB3502C1B208863D395A9E0A000CC575778CA2943232D36B8967F9DB0B2BE6
-        F9ED90A9F44711B9D2EF3FD99E0A00EAB566D5BAB8BAB72601405E4DAF25DF91
+        034A65DC591D782AEB8B600F14AF859C21B9EF185FDA3AD79C1CFA3970DD80B1
+        0C30E886D2F65476696E284C623B1729E4414942F00BE487FD01DF838BDB6746
+        06D4A94F00835E28FF5440D4DDAA540A2F9E54269FBF89CCBFA546D4F83EF470
+        B0D51A81605904C39E1C2D4F050086E2BA3B46514A1999E9B5C4B3FCED8515F3
+        FC8F90A9F44711B9D2EF3FD99E0A00EAB566D5BAB8BAB72601405E4DAF25DF91
         5C01307C84EDBC69791E0428C54B9AE49C074F2522F7015C1287DCB85BA779CE
         BEC6DB2739E0972CC95ABFD2FB89642DE097ACDD6F07C88C2DEC88D629924D8F
         D20F9DE4AE39B0295AA79C6FC3A1EB3A37B1B82A640A40AB1F0697B996984CE5
         2616579D9E5DEF412E52288AD6D1E3E0225913ADA3B948A1D839F77F9E4CA7FE
-        F5D13F71FD066531C997119BF0D70000000049454E44AE426082}
+        F5D13F71FD06646FC997FB9C63D50000000049454E44AE426082}
       BitmapSize = 24
       ShowImage = True
       Font.Color = claWhite
@@ -197,13 +197,36 @@ object fmSetSize: TfmSetSize
         Appearance.FilterMatchLayout.Font.Size = 16.000000000000000000
         Appearance.FilterInverseMatchLayout.Font.Size = 16.000000000000000000
         Appearance.BandLayout.Font.Size = 16.000000000000000000
+        Appearance.BandLayout.Stroke.Color = xFFF0F0F0
+        Appearance.FixedLayout.Fill.Kind = gfkGradient
+        Appearance.FixedLayout.Fill.Color = claWhite
+        Appearance.FixedLayout.Fill.ColorTo = claWhite
         Appearance.FixedLayout.Font.Size = 16.000000000000000000
+        Appearance.FixedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.FixedSelectedLayout.Fill.Kind = gfkGradient
+        Appearance.FixedSelectedLayout.Fill.Color = x7F2A96FF
+        Appearance.FixedSelectedLayout.Fill.ColorTo = x7F2A96FF
         Appearance.FixedSelectedLayout.Font.Size = 16.000000000000000000
+        Appearance.FixedSelectedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.FocusedLayout.Fill.Kind = gfkGradient
+        Appearance.FocusedLayout.Fill.Color = x7F2A96FF
+        Appearance.FocusedLayout.Fill.ColorTo = x7F2A96FF
         Appearance.FocusedLayout.Font.Size = 16.000000000000000000
+        Appearance.FocusedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.GroupLayout.Fill.Color = claWhite
         Appearance.GroupLayout.Font.Size = 16.000000000000000000
+        Appearance.GroupLayout.Stroke.Color = xFFF0F0F0
         Appearance.NormalLayout.Font.Size = 16.000000000000000000
+        Appearance.NormalLayout.Stroke.Color = xFFF0F0F0
+        Appearance.SelectedLayout.Fill.Kind = gfkGradient
+        Appearance.SelectedLayout.Fill.Color = x7F2A96FF
+        Appearance.SelectedLayout.Fill.ColorTo = x7F2A96FF
         Appearance.SelectedLayout.Font.Size = 16.000000000000000000
+        Appearance.SelectedLayout.Font.StyleExt = {00070000000000000004000000}
+        Appearance.SelectedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.SummaryLayout.Fill.Color = claWhite
         Appearance.SummaryLayout.Font.Size = 16.000000000000000000
+        Appearance.SummaryLayout.Stroke.Color = xFFF0F0F0
         Editor = getNone
         Header = 'ID'
         Settings = [gcsAppearance, gcsEditor, gcsReadOnly]
@@ -215,13 +238,36 @@ object fmSetSize: TfmSetSize
         Appearance.FilterMatchLayout.Font.Size = 16.000000000000000000
         Appearance.FilterInverseMatchLayout.Font.Size = 16.000000000000000000
         Appearance.BandLayout.Font.Size = 16.000000000000000000
+        Appearance.BandLayout.Stroke.Color = xFFF0F0F0
+        Appearance.FixedLayout.Fill.Kind = gfkGradient
+        Appearance.FixedLayout.Fill.Color = claWhite
+        Appearance.FixedLayout.Fill.ColorTo = claWhite
         Appearance.FixedLayout.Font.Size = 16.000000000000000000
+        Appearance.FixedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.FixedSelectedLayout.Fill.Kind = gfkGradient
+        Appearance.FixedSelectedLayout.Fill.Color = x7F2A96FF
+        Appearance.FixedSelectedLayout.Fill.ColorTo = x7F2A96FF
         Appearance.FixedSelectedLayout.Font.Size = 16.000000000000000000
+        Appearance.FixedSelectedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.FocusedLayout.Fill.Kind = gfkGradient
+        Appearance.FocusedLayout.Fill.Color = x7F2A96FF
+        Appearance.FocusedLayout.Fill.ColorTo = x7F2A96FF
         Appearance.FocusedLayout.Font.Size = 16.000000000000000000
+        Appearance.FocusedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.GroupLayout.Fill.Color = claWhite
         Appearance.GroupLayout.Font.Size = 16.000000000000000000
+        Appearance.GroupLayout.Stroke.Color = xFFF0F0F0
         Appearance.NormalLayout.Font.Size = 16.000000000000000000
+        Appearance.NormalLayout.Stroke.Color = xFFF0F0F0
+        Appearance.SelectedLayout.Fill.Kind = gfkGradient
+        Appearance.SelectedLayout.Fill.Color = x7F2A96FF
+        Appearance.SelectedLayout.Fill.ColorTo = x7F2A96FF
         Appearance.SelectedLayout.Font.Size = 16.000000000000000000
+        Appearance.SelectedLayout.Font.StyleExt = {00070000000000000004000000}
+        Appearance.SelectedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.SummaryLayout.Fill.Color = claWhite
         Appearance.SummaryLayout.Font.Size = 16.000000000000000000
+        Appearance.SummaryLayout.Stroke.Color = xFFF0F0F0
         Header = #1056#1072#1079#1084#1077#1088
         Settings = [gcsReadOnly]
         Width = 200.000000000000000000
@@ -230,13 +276,36 @@ object fmSetSize: TfmSetSize
         Appearance.FilterMatchLayout.Font.Size = 16.000000000000000000
         Appearance.FilterInverseMatchLayout.Font.Size = 16.000000000000000000
         Appearance.BandLayout.Font.Size = 16.000000000000000000
+        Appearance.BandLayout.Stroke.Color = xFFF0F0F0
+        Appearance.FixedLayout.Fill.Kind = gfkGradient
+        Appearance.FixedLayout.Fill.Color = claWhite
+        Appearance.FixedLayout.Fill.ColorTo = claWhite
         Appearance.FixedLayout.Font.Size = 16.000000000000000000
+        Appearance.FixedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.FixedSelectedLayout.Fill.Kind = gfkGradient
+        Appearance.FixedSelectedLayout.Fill.Color = x7F2A96FF
+        Appearance.FixedSelectedLayout.Fill.ColorTo = x7F2A96FF
         Appearance.FixedSelectedLayout.Font.Size = 16.000000000000000000
+        Appearance.FixedSelectedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.FocusedLayout.Fill.Kind = gfkGradient
+        Appearance.FocusedLayout.Fill.Color = x7F2A96FF
+        Appearance.FocusedLayout.Fill.ColorTo = x7F2A96FF
         Appearance.FocusedLayout.Font.Size = 16.000000000000000000
+        Appearance.FocusedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.GroupLayout.Fill.Color = claWhite
         Appearance.GroupLayout.Font.Size = 16.000000000000000000
+        Appearance.GroupLayout.Stroke.Color = xFFF0F0F0
         Appearance.NormalLayout.Font.Size = 16.000000000000000000
+        Appearance.NormalLayout.Stroke.Color = xFFF0F0F0
+        Appearance.SelectedLayout.Fill.Kind = gfkGradient
+        Appearance.SelectedLayout.Fill.Color = x7F2A96FF
+        Appearance.SelectedLayout.Fill.ColorTo = x7F2A96FF
         Appearance.SelectedLayout.Font.Size = 16.000000000000000000
+        Appearance.SelectedLayout.Font.StyleExt = {00070000000000000004000000}
+        Appearance.SelectedLayout.Stroke.Color = xFFF0F0F0
+        Appearance.SummaryLayout.Fill.Color = claWhite
         Appearance.SummaryLayout.Font.Size = 16.000000000000000000
+        Appearance.SummaryLayout.Stroke.Color = xFFF0F0F0
         Header = #1050'-'#1074#1086
         Settings = [gcsEditor, gcsReadOnly]
         Width = 188.000000000000000000
@@ -244,6 +313,8 @@ object fmSetSize: TfmSetSize
     Designer = False
     FilterActions = <>
     FilterAppearance.Stroke.Color = xFFF0F0F0
+    SortIndicatorAppearance.IndexFont.Size = 8.000000000000000000
+    SortIndicatorAppearance.IndexFont.Color = claNull
     FixedColumnCount = 2
     GlobalFont.Size = 16.000000000000000000
     Icons.ExpandIcon.PNG = {
@@ -699,6 +770,7 @@ object fmSetSize: TfmSetSize
       6C6C3D2223313231333133222066696C6C2D72756C653D226576656E6F646422
       2069643D2243686576726F6E5F5269676874222F3E3C672F3E3C672F3E3C672F
       3E3C672F3E3C672F3E3C672F3E3C2F7376673E0D0A}
+    OnGetInplaceEditorProperties = tlSizeGetInplaceEditorProperties
     OnSelectCell = tlSizeSelectCell
     Options.Column.Stretching.Enabled = True
     Stroke.Color = xFFF0F0F0
